@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="14dp">
+
+    <!-- Code Text -->
+    <TextView
+        android:id="@+id/dtc_code_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="P0A80"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:fontFamily="monospace"
+        android:textStyle="bold"
+        android:paddingEnd="14dp"
+        android:minWidth="72dp" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/dtc_description_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Hybrid Battery Pack Degradation"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <!-- Status Badge -->
+    <TextView
+        android:id="@+id/dtc_status_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confirmed"
+        android:textColor="@color/red_400"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:background="@color/card_border"
+        android:layout_marginStart="10dp" />
+
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/tab_dashboard" />
+    <item
+        android:id="@+id/navigation_battery"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="@string/tab_battery" />
+    <item
+        android:id="@+id/navigation_charging"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/tab_charging" />
+    <item
+        android:id="@+id/navigation_device"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/tab_device" />
+    <item
+        android:id="@+id/navigation_diagnostics"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/tab_diagnostics" />
+    <item
+        android:id="@+id/navigation_session"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="@string/tab_session" />
+    <item
+        android:id="@+id/navigation_controls"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="@string/tab_controls" />
+</menu>

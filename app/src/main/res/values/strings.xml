@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EV Connect</string>
+    <string name="tab_dashboard">Dash</string>
+    <string name="tab_battery">Battery</string>
+    <string name="tab_charging">Charge</string>
+    <string name="tab_device">Device</string>
+    <string name="tab_diagnostics">Diag</string>
+    <string name="tab_session">Session</string>
+    <string name="tab_controls">Ctrl</string>
+
+    <string name="connect_title">EV Connect — BYD OBD-II Monitor</string>
+    <string name="connect_subtitle">Connect to your BYD Yuan Plus (Atto 3)</string>
+    <string name="connect_vgate">vGate iCar Pro BLE</string>
+    <string name="connect_vgate_desc">Recommended — Auto-detect service</string>
+    <string name="connect_generic">Generic BLE Adapter</string>
+    <string name="connect_generic_desc">ELM327, vLinker, Carista</string>
+    <string name="connect_wifi">WiFi OBD Adapter</string>
+    <string name="connect_wifi_desc">WebSocket connection</string>
+    <string name="connect_demo">Demo Mode</string>
+    <string name="connect_demo_desc">Interactive simulator</string>
+
+    <string name="wifi_ip_hint">Adapter IP (e.g. 192.168.0.10)</string>
+    <string name="wifi_port_hint">Port (default 35000)</string>
+    <string name="wifi_connect">Connect via WiFi</string>
+
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_error">Connection Error</string>
+    <string name="status_demo">DEMO</string>
+
+    <string name="disconnect">Disconnect</string>
+    <string name="scan">Scan</string>
+    <string name="clear_codes">Clear All Codes</string>
+    <string name="stop_charging">Stop Charging</string>
+    <string name="start_logging">Start Logging</string>
+    <string name="stop_logging">Stop Logging</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="clear_log">Clear Log</string>
+    <string name="reset_trip">Reset Trip</string>
+
+    <string name="speed">Speed</string>
+    <string name="soc">SOC</string>
+    <string name="power">Power</string>
+    <string name="range">Range</string>
+    <string name="voltage">Voltage</string>
+    <string name="current">Current</string>
+    <string name="rpm">Motor RPM</string>
+    <string name="motor_temp">Motor Temp</string>
+    <string name="battery_temp">Battery Temp</string>
+    <string name="cabin_temp">Cabin Temp</string>
+    <string name="ambient_temp">Ambient Temp</string>
+    <string name="drive_mode">Drive Mode</string>
+    <string name="regen">Regen</string>
+    <string name="hvac">HVAC</string>
+
+    <string name="battery_health">Battery Health</string>
+    <string name="soh">SOH</string>
+    <string name="cell_balancing">Cell Balancing</string>
+    <string name="insulation">Insulation</string>
+    <string name="cycle_count">Cycle Count</string>
+    <string name="battery_specs">Battery Specifications</string>
+
+    <string name="charging_type_dc">DC Fast (60kW CCS2)</string>
+    <string name="charging_type_ac_l2">AC Level 2 (7.2kW Type 2)</string>
+    <string name="charging_type_ac_l1">AC Level 1 (1.8kW)</string>
+    <string name="energy_added">Energy Added</string>
+    <string name="time_remaining">Time Remaining</string>
+    <string name="charge_efficiency">Charge Efficiency</string>
+
+    <string name="dtc_none">No trouble codes found</string>
+    <string name="dtc_confirmed">Confirmed</string>
+    <string name="dtc_pending">Pending</string>
+    <string name="dtc_permanent">Permanent</string>
+
+    <string name="eco_score">Eco Score</string>
+    <string name="eco_acceleration">Acceleration</string>
+    <string name="eco_braking">Braking</string>
+    <string name="eco_speed">Speed</string>
+    <string name="eco_efficiency">Efficiency</string>
+
+    <string name="trip_distance">Distance</string>
+    <string name="trip_duration">Duration</string>
+    <string name="trip_avg_speed">Avg Speed</string>
+    <string name="trip_energy">Energy Used</string>
+    <string name="trip_regen">Regen Recovery</string>
+    <string name="trip_cost">Trip Cost</string>
+
+    <string name="alert_low_battery">Low Battery Warning</string>
+    <string name="alert_overheating">Temperature Warning</string>
+    <string name="alert_high_power">High Power Draw</string>
+    <string name="alert_dtc">DTC Detected</string>
+    <string name="alert_range">Low Range Warning</string>
+
+    <string name="controls_warning">OBD-II is a read-only diagnostic protocol. Vehicle controls require direct CAN bus access.</string>
+
+    <string name="km_unit">km/h</string>
+    <string name="kw_unit">kW</string>
+    <string name="v_unit">V</string>
+    <string name="a_unit">A</string>
+    <string name="c_unit">°C</string>
+    <string name="kwh_unit">kWh</string>
+    <string name="whkm_unit">Wh/km</string>
+    <string name="percent_unit">%</string>
+    <string name="mv_unit">mV</string>
+
+    <string name="created_by">Created by Dr. Waleed Mandour</string>
+    <string name="bluetooth_permission_required">Bluetooth permissions are required to connect to OBD adapters</string>
+    <string name="location_permission_required">Location permission is required for BLE scanning</string>
+    <string name="notification_permission_required">Notification permission needed for connection service</string>
+
+    <string name="ac_l1">AC L1 1.8kW</string>
+    <string name="ac_l2">AC L2 7.2kW</string>
+    <string name="dc_fast">DC Fast 60kW</string>
+    <string name="not_charging">Not Charging</string>
+</resources>

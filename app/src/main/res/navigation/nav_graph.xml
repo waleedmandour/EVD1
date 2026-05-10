@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.evconnect.byd.ui.dashboard.DashboardFragment"
+        android:label="@string/tab_dashboard" />
+    <fragment
+        android:id="@+id/navigation_battery"
+        android:name="com.evconnect.byd.ui.battery.BatteryFragment"
+        android:label="@string/tab_battery" />
+    <fragment
+        android:id="@+id/navigation_charging"
+        android:name="com.evconnect.byd.ui.charging.ChargingFragment"
+        android:label="@string/tab_charging" />
+    <fragment
+        android:id="@+id/navigation_device"
+        android:name="com.evconnect.byd.ui.device.DeviceFragment"
+        android:label="@string/tab_device" />
+    <fragment
+        android:id="@+id/navigation_diagnostics"
+        android:name="com.evconnect.byd.ui.diagnostics.DiagnosticsFragment"
+        android:label="@string/tab_diagnostics" />
+    <fragment
+        android:id="@+id/navigation_session"
+        android:name="com.evconnect.byd.ui.session.SessionFragment"
+        android:label="@string/tab_session" />
+    <fragment
+        android:id="@+id/navigation_controls"
+        android:name="com.evconnect.byd.ui.controls.ControlsFragment"
+        android:label="@string/tab_controls" />
+</navigation>

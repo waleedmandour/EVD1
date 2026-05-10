@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme (default) -->
+    <style name="Theme.EVConnect" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_500</item>
+        <item name="colorPrimaryVariant">@color/emerald_700</item>
+        <item name="colorSecondary">@color/violet_400</item>
+        <item name="colorSecondaryVariant">@color/violet_600</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnPrimary">@color/bg_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorError">@color/red_400</item>
+        <item name="colorControlNormal">@color/slate_600</item>
+        <item name="bottomNavigationStyle">@style/Widget.EVConnect.BottomNav</item>
+    </style>
+
+    <style name="Widget.EVConnect.BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="backgroundTint">@color/card_bg</item>
+        <item name="itemIconTint">@color/bottom_nav_item_color</item>
+        <item name="itemTextColor">@color/bottom_nav_item_color</item>
+        <item name="elevation">8dp</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="Theme.EVConnect.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="CardView.Dark" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/card_bg</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/card_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Metric card -->
+    <style name="MetricCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/card_bg</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/card_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Badge style -->
+    <style name="Badge.Emerald" parent="Widget.MaterialComponents.TextView">
+        <item name="android:background">@drawable/badge_emerald</item>
+        <item name="android:textColor">@color/bg_primary</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="Badge.Amber" parent="Badge.Emerald">
+        <item name="android:background">@drawable/badge_amber</item>
+    </style>
+
+    <style name="Badge.Red" parent="Badge.Emerald">
+        <item name="android:background">@drawable/badge_red</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <style name="Badge.Violet" parent="Badge.Emerald">
+        <item name="android:background">@drawable/badge_violet</item>
+    </style>
+
+    <style name="Badge.Cyan" parent="Badge.Emerald">
+        <item name="android:background">@drawable/badge_cyan</item>
+    </style>
+
+    <!-- Text styles -->
+    <style name="TextAppearance.EVConnect.Label" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="TextAppearance.EVConnect.Value" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <style name="TextAppearance.EVConnect.ValueSmall" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <style name="TextAppearance.EVConnect.Unit" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="TextAppearance.EVConnect.SectionTitle" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Button styles -->
+    <style name="Widget.EVConnect.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/emerald_500</item>
+        <item name="android:textColor">@color/bg_primary</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="Widget.EVConnect.Button.Outline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/emerald_500</item>
+        <item name="android:textColor">@color/emerald_500</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="Widget.EVConnect.Button.Danger" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/red_500</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+</resources>
