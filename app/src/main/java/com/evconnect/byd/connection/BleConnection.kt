@@ -46,6 +46,14 @@ class BleConnection(private val context: Context) {
         bluetoothAdapter = bm?.adapter
     }
 
+    private fun hasBluetoothConnectPermission(): Boolean {
+        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            ActivityCompat.checkSelfPermission(context, Manifest.permission.BLUETOOTH_CONNECT) == PackageManager.PERMISSION_GRANTED
+        } else {
+            true
+        }
+    }
+
     val isBluetoothAvailable: Boolean
         get() = bluetoothAdapter != null && bluetoothAdapter!!.isEnabled
 
@@ -167,11 +175,14 @@ class BleConnection(private val context: Context) {
         bluetoothGatt = device.connectGatt(context, false, gattCallback, BluetoothDevice.TRANSPORT_LE)
     }
 
+    @SuppressLint("MissingPermission")
     private val gattCallback = object : BluetoothGattCallback() {
         override fun onConnectionStateChange(gatt: BluetoothGatt, status: Int, newState: Int) {
             when (newState) {
                 BluetoothProfile.STATE_CONNECTED -> {
-                    gatt.requestMtu(512)
+                    if (hasBluetoothConnectPermission()) {
+                        gatt.requestMtu(512)
+                    }
                 }
                 BluetoothProfile.STATE_DISCONNECTED -> {
                     if (AppStore.connectionStatus.value == ConnectionStatus.CONNECTED) {
@@ -185,8 +196,11 @@ class BleConnection(private val context: Context) {
             }
         }
 
+        @SuppressLint("MissingPermission")
         override fun onMtuChanged(gatt: BluetoothGatt, mtu: Int, status: Int) {
-            gatt.discoverServices()
+            if (hasBluetoothConnectPermission()) {
+                gatt.discoverServices()
+            }
         }
 
         override fun onServicesDiscovered(gatt: BluetoothGatt, status: Int) {
@@ -221,8 +235,10 @@ class BleConnection(private val context: Context) {
                 val descriptor = notifyCharacteristic!!.getDescriptor(
                     UUID.fromString("00002902-0000-1000-8000-00805f9b34fb")
                 )
-                descriptor?.value = BluetoothGattDescriptor.ENABLE_NOTIFICATION_VALUE
-                gatt.writeDescriptor(descriptor)
+                if (descriptor != null) {
+                    descriptor.setValue(BluetoothGattDescriptor.ENABLE_NOTIFICATION_VALUE)
+                    gatt.writeDescriptor(descriptor)
+                }
             }
 
             if (writeCharacteristic != null) {
@@ -233,7 +249,7 @@ class BleConnection(private val context: Context) {
         }
 
         override fun onCharacteristicChanged(gatt: BluetoothGatt, characteristic: BluetoothGattCharacteristic) {
-            val data = String(characteristic.value)
+            val data = String(characteristic.getValue() ?: ByteArray(0))
             responseBuffer.append(data)
 
             while (true) {
@@ -301,7 +317,7 @@ class BleConnection(private val context: Context) {
         writeCharacteristic?.let { char ->
             val bytes = "$command\r".toByteArray(Charsets.UTF_8)
             char.writeType = BluetoothGattCharacteristic.WRITE_TYPE_NO_RESPONSE
-            char.value = bytes
+            char.setValue(bytes)
             bluetoothGatt?.writeCharacteristic(char)
         }
     }
@@ -320,9 +336,12 @@ class BleConnection(private val context: Context) {
         return true
     }
 
+    @SuppressLint("MissingPermission")
     fun disconnect() {
         try {
-            bluetoothGatt?.disconnect()
+            if (checkPermissions()) {
+                bluetoothGatt?.disconnect()
+            }
             bluetoothGatt?.close()
         } catch (_: Exception) {}
         bluetoothGatt = null

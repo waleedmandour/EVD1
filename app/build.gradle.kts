@@ -17,6 +17,15 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        create("release") {
+            storeFile = file("../evd-release-key.jks")
+            storePassword = "evd123456"
+            keyAlias = "evd"
+            keyPassword = "evd123456"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -24,12 +33,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.create("release") {
-                storeFile = file("../evd-release-key.jks")
-                storePassword = "evd123456"
-                keyAlias = "evd"
-                keyPassword = "evd123456"
-            }
+            signingConfig = signingConfigs.getByName("release")
         }
         debug {
             isDebuggable = true
